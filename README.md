@@ -9,7 +9,7 @@ Causalith maps research by claims, not citations. This public harness runs a cur
 ## Current Numbers
 
 <!-- metrics:start -->
-Last refreshed: `2026-11-30T14:15:17.973033+00:00`
+Last refreshed: `2026-12-07T14:01:30.421606+00:00`
 
 | Metric | Current | Target | Status |
 | --- | ---: | ---: | --- |
